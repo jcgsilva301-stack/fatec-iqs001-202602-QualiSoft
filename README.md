@@ -1,0 +1,1 @@
+# fatec-iqs001-202602-QualiSoft
